@@ -1,0 +1,107 @@
+{
+  "plate_id": "CNS-ORG-2026-01",
+  "assay_name": "iPSC Cortical Organoid Neuroprotection & Seizure Liability Screen",
+  "organoid_line": "WTC11-NGN2 Cortical Organoid",
+  "div_age_days": 65,
+  "wells": [
+    {
+      "well_id": "A1",
+      "compound": "DMSO Vehicle",
+      "concentration_um": 0.1,
+      "role": "vehicle_control",
+      "replicate": 1,
+      "image_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\images\\A1.png",
+      "mea_baseline_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\A1_baseline.csv",
+      "mea_post_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\A1_post.csv",
+      "notes": "Baseline vehicle control organoid (DIV 65)"
+    },
+    {
+      "well_id": "A2",
+      "compound": "DMSO Vehicle",
+      "concentration_um": 0.1,
+      "role": "vehicle_control",
+      "replicate": 2,
+      "image_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\images\\A2.png",
+      "mea_baseline_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\A2_baseline.csv",
+      "mea_post_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\A2_post.csv",
+      "notes": "Baseline vehicle control replicate"
+    },
+    {
+      "well_id": "A3",
+      "compound": "Rotenone",
+      "concentration_um": 10.0,
+      "role": "positive_toxin",
+      "replicate": 1,
+      "image_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\images\\A3.png",
+      "mea_baseline_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\A3_baseline.csv",
+      "mea_post_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\A3_post.csv",
+      "notes": "Positive neurotoxicity control (mitochondrial complex I inhibitor)"
+    },
+    {
+      "well_id": "B1",
+      "compound": "NEU-104",
+      "concentration_um": 5.0,
+      "role": "candidate",
+      "replicate": 1,
+      "image_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\images\\B1.png",
+      "mea_baseline_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\B1_baseline.csv",
+      "mea_post_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\B1_post.csv",
+      "notes": "BDNF-mimetic neurotrophic lead candidate"
+    },
+    {
+      "well_id": "B2",
+      "compound": "NEU-104",
+      "concentration_um": 5.0,
+      "role": "candidate",
+      "replicate": 2,
+      "image_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\images\\B2.png",
+      "mea_baseline_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\B2_baseline.csv",
+      "mea_post_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\B2_post.csv",
+      "notes": "BDNF-mimetic lead candidate replicate"
+    },
+    {
+      "well_id": "B3",
+      "compound": "NEU-104",
+      "concentration_um": 5.0,
+      "role": "qc_challenge",
+      "replicate": 3,
+      "image_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\images\\B3.png",
+      "mea_baseline_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\B3_baseline.csv",
+      "mea_post_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\B3_post.csv",
+      "notes": "Out-of-focus Z-plane + corner debris artifact (tests autonomous QC loop)"
+    },
+    {
+      "well_id": "C1",
+      "compound": "CMP-782",
+      "concentration_um": 1.0,
+      "role": "candidate",
+      "replicate": 1,
+      "image_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\images\\C1.png",
+      "mea_baseline_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\C1_baseline.csv",
+      "mea_post_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\C1_post.csv",
+      "notes": "Allosteric AMPA modulator - low dose"
+    },
+    {
+      "well_id": "C2",
+      "compound": "CMP-782",
+      "concentration_um": 10.0,
+      "role": "candidate",
+      "replicate": 1,
+      "image_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\images\\C2.png",
+      "mea_baseline_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\C2_baseline.csv",
+      "mea_post_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\C2_post.csv",
+      "notes": "Allosteric AMPA modulator - optimal therapeutic dose"
+    },
+    {
+      "well_id": "C3",
+      "compound": "CMP-782",
+      "concentration_um": 50.0,
+      "role": "candidate",
+      "replicate": 1,
+      "image_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\images\\C3.png",
+      "mea_baseline_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\C3_baseline.csv",
+      "mea_post_path": "C:\\Users\\Ankita\\OneDrive\\Documents\\ORGAN AI\\data\\sample_plate\\mea\\C3_post.csv",
+      "notes": "Allosteric AMPA modulator - high dose (hidden functional hyperexcitability)"
+    }
+  ]
+}
