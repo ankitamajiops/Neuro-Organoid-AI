@@ -275,8 +275,52 @@ def _generate_mea_recording(
 def ensure_sample_plate(data_dir: Path) -> PlateManifest:
     """Create (or load if present) the benchmark 9-well CNS drug screening dataset."""
     manifest_path = data_dir / "manifest.json"
+
     if manifest_path.exists():
-        return PlateManifest.model_validate_json(manifest_path.read_text(encoding="utf-8"))
+        manifest = PlateManifest.model_validate_json(
+            manifest_path.read_text(encoding="utf-8")
+        )
+
+        updated_wells = []
+        for well in manifest.wells:
+            image_name = well.image_path.replace("\\", "/").split("/")[-1]
+
+            baseline_name = (
+                well.mea_baseline_path.replace("\\", "/").split("/")[-1]
+                if well.mea_baseline_path else None
+            )
+
+            post_name = (
+                well.mea_post_path.replace("\\", "/").split("/")[-1]
+                if well.mea_post_path else None
+            )
+
+            updated_wells.append(
+                well.model_copy(
+                    update={
+                        "image_path": str(data_dir / "images" / image_name),
+                        "mea_baseline_path": (
+                            str(data_dir / "mea" / baseline_name)
+                            if baseline_name else None
+                        ),
+                        "mea_post_path": (
+                            str(data_dir / "mea" / post_name)
+                            if post_name else None
+                        ),
+                    }
+                )
+            )
+
+        updated_manifest = manifest.model_copy(
+            update={"wells": updated_wells}
+        )
+
+        manifest_path.write_text(
+            updated_manifest.model_dump_json(indent=2),
+            encoding="utf-8",
+        )
+
+        return updated_manifest
 
     img_dir = data_dir / "images"
     mea_dir = data_dir / "mea"
